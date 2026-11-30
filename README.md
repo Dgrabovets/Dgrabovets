@@ -73,5 +73,3 @@ Away from code: travelling (30+ countries so far), hiking and trekking, weightli
 ### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/headings/statistics-dark.svg"><img src="assets/headings/statistics-light.svg" alt="Statistics"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" alt="GitHub statistics" width="100%"></picture>
-
-<sub>Cards and statistics are generated daily by a workflow in this repository.</sub>

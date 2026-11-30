@@ -46,5 +46,3 @@ Away from code: travelling (30+ countries so far), hiking and trekking, weightli
 ### Statistics
 
 {{stats}}
-
-<sub>Cards and statistics are generated daily by a workflow in this repository.</sub>
